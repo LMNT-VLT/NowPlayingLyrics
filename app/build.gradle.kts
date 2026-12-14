@@ -11,8 +11,8 @@ android {
         applicationId = "com.jimfuller.nowplayinglyrics"
         minSdk = 29
         targetSdk = 34
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "1.1"
     }
 
     // A fixed signing key kept in the project, so every new build
